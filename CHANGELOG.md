@@ -1,3 +1,9 @@
+## [6.0.15](https://github.com/rvagg/bole/compare/v6.0.14...v6.0.15) (2026-12-02)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#101](https://github.com/rvagg/bole/issues/101)) ([8d3a390](https://github.com/rvagg/bole/commit/8d3a390c7fe58045714f230c289bca66dc560247))
+
 ## [6.0.14](https://github.com/rvagg/bole/compare/v6.0.13...v6.0.14) (2026-10-30)
 
 ### Trivial Changes
